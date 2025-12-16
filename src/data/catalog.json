@@ -1,0 +1,30 @@
+[
+  {
+    "id": "chair1",
+    "name": "Silla Moderna",
+    "category": "sillas",
+    "image": "/furniture/chair1.jpg",
+    "price": 150
+  },
+  {
+    "id": "sofa1",
+    "name": "Sofá de 3 plazas",
+    "category": "sofas",
+    "image": "/furniture/sofa1.jpg",
+    "price": 800
+  },
+  {
+    "id": "table1",
+    "name": "Mesa de comedor",
+    "category": "mesas",
+    "image": "/furniture/table1.jpg",
+    "price": 300
+  },
+  {
+    "id": "bed1",
+    "name": "Cama King Size",
+    "category": "camas",
+    "image": "/furniture/bed1.jpg",
+    "price": 600
+  }
+]
